@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-03T09:00:12.899766+00:00",
+  "generated": "2026-12-04T15:55:20.075646+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "88d689516995ca0ac23a2958b6d84dc27bc1322869110797adb1e4a23d565a34",
+      "hash": "4d9c4cfebf5161c6e4b0f00cbc95bb6d1a5c7f0ee3261067b073e6412546af2f",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -41,7 +41,7 @@
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "5ff75ddd5a0b2fbbdafeac73602525260a79f3636b276bec5b045d2c4f21188c",
+      "hash": "bc88611c14dd845d780284c77c9ff855f2a58fd5be5aa06a9d61b084d094b418",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
