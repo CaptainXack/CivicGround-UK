@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-04T15:55:20.075646+00:00",
+  "generated": "2026-12-05T16:20:39.013163+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "4d9c4cfebf5161c6e4b0f00cbc95bb6d1a5c7f0ee3261067b073e6412546af2f",
+      "hash": "5fd348c29ace1ecbf8cadb27189a1d8b078863b00dd150ceb198b6dfa6ce032d",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -48,7 +48,7 @@
       "name": "Crime and Policing Act 2026",
       "url": "https://www.legislation.gov.uk/ukpga/2026/20/contents",
       "baseline": "0926c9a261fcfbab3692e2dd303f31c716e27bba92a5957aabd28533629c7457",
-      "hash": "a29de96f2c0db1668dfb0d579f5698c630aa639608b739c1ecfd1eeb4084d2a1",
+      "hash": "38db8eae511e4379427a96a46da60db7c8914f5574f02bb5b4c8128f32d4287b",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
