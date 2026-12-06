@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T16:20:39.013163+00:00",
+  "generated": "2026-12-06T16:21:20.333492+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
@@ -34,14 +34,14 @@
       "name": "Dispersal powers",
       "url": "https://www.legislation.gov.uk/ukpga/2014/12/section/35",
       "baseline": "8f1c73addf68571bbd1cb77b49119d9d308d96bcac5dcf1e133c96b78a06bb64",
-      "hash": "8fc977bdc0370401abad7b4e63d22c53d55d92838450300eeef831957ab72b76",
+      "hash": "939323595cabf691f7c0e2cf842a9cafc4ad974a9ccb5f50d3af912dbbd7196e",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "bc88611c14dd845d780284c77c9ff855f2a58fd5be5aa06a9d61b084d094b418",
+      "hash": "c153f26d7eda513506a5006e4dfa0c259086746848196b88b0757a3265f7f398",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
