@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:44:17.684354+00:00",
+  "generated": "2026-12-08T19:29:42.969290+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
@@ -48,7 +48,7 @@
       "name": "Crime and Policing Act 2026",
       "url": "https://www.legislation.gov.uk/ukpga/2026/20/contents",
       "baseline": "0926c9a261fcfbab3692e2dd303f31c716e27bba92a5957aabd28533629c7457",
-      "hash": "38db8eae511e4379427a96a46da60db7c8914f5574f02bb5b4c8128f32d4287b",
+      "hash": "c0abce1672b350a3b5cd7a650154b8f6c70919a06cb226621f86941fb0ca9267",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
