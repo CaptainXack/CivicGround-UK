@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:05:17.447433+00:00",
+  "generated": "2026-12-12T00:27:26.792540+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
@@ -41,7 +41,7 @@
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "5ff75ddd5a0b2fbbdafeac73602525260a79f3636b276bec5b045d2c4f21188c",
+      "hash": "53b76d42ab27c387e205a03a21c8db775245ff919c0033efdcc3578061ab79f1",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
