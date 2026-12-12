@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:27:26.792540+00:00",
+  "generated": "2026-12-12T23:04:07.610963+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
@@ -34,7 +34,7 @@
       "name": "Dispersal powers",
       "url": "https://www.legislation.gov.uk/ukpga/2014/12/section/35",
       "baseline": "8f1c73addf68571bbd1cb77b49119d9d308d96bcac5dcf1e133c96b78a06bb64",
-      "hash": "4cf0bc42a9e9c3355d219c9f1de8e24b5f3c22fc0c7c51e48c4e040ac2be799d",
+      "hash": "f773b4f9333a0eb58337fd34de1a29276c22e1a292b20adbd785067ec30428a9",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
