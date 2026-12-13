@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-12T23:04:07.610963+00:00",
+  "generated": "2026-12-13T22:49:52.453342+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "6b75e0edfeaa2259027b8457b918b8f5bcbb4cc8cb03dc56db0c45f65f25cffa",
+      "hash": "25f33a1b3e8b28377414ec4642b4a49b9f5921d123ad40f7cf64265cbb53945e",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -34,21 +34,21 @@
       "name": "Dispersal powers",
       "url": "https://www.legislation.gov.uk/ukpga/2014/12/section/35",
       "baseline": "8f1c73addf68571bbd1cb77b49119d9d308d96bcac5dcf1e133c96b78a06bb64",
-      "hash": "f773b4f9333a0eb58337fd34de1a29276c22e1a292b20adbd785067ec30428a9",
+      "hash": "248a85c840e2b0bc957a9ac5a8ef85d01d6cafa747130ab1022260c2b8e0abdd",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "53b76d42ab27c387e205a03a21c8db775245ff919c0033efdcc3578061ab79f1",
+      "hash": "6d9b113766db98141670a190b67b6df576888a7ef1fef96f5ecc2fdf963c0273",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
       "name": "Crime and Policing Act 2026",
       "url": "https://www.legislation.gov.uk/ukpga/2026/20/contents",
       "baseline": "0926c9a261fcfbab3692e2dd303f31c716e27bba92a5957aabd28533629c7457",
-      "hash": "c0267d300cb85cf3ad444ecb7ab520f6980aa7d46886b8c38b3dab84a28104b3",
+      "hash": "11e3cfb43bd51bfb0d60a01a231b5ca7a5c8e623735b979f6062572575c3fc54",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
