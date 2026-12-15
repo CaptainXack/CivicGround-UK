@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-13T22:49:52.453342+00:00",
+  "generated": "2026-12-15T03:34:44.623561+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "25f33a1b3e8b28377414ec4642b4a49b9f5921d123ad40f7cf64265cbb53945e",
+      "hash": "08b565a350005a30f074509b7ddc06c39a960cf11823b0b640bad206b0fee2a3",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -34,7 +34,7 @@
       "name": "Dispersal powers",
       "url": "https://www.legislation.gov.uk/ukpga/2014/12/section/35",
       "baseline": "8f1c73addf68571bbd1cb77b49119d9d308d96bcac5dcf1e133c96b78a06bb64",
-      "hash": "248a85c840e2b0bc957a9ac5a8ef85d01d6cafa747130ab1022260c2b8e0abdd",
+      "hash": "66f64588f79eccb4906806aa6076f649194836ae658226fa331108d7f8cfad30",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -48,7 +48,7 @@
       "name": "Crime and Policing Act 2026",
       "url": "https://www.legislation.gov.uk/ukpga/2026/20/contents",
       "baseline": "0926c9a261fcfbab3692e2dd303f31c716e27bba92a5957aabd28533629c7457",
-      "hash": "11e3cfb43bd51bfb0d60a01a231b5ca7a5c8e623735b979f6062572575c3fc54",
+      "hash": "c2e0178143ebf8f4ca7026977daa3f6b644710acfaed526f51ae3d789ab45ec1",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
