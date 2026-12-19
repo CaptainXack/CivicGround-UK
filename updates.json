@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T13:49:22.405522+00:00",
+  "generated": "2026-12-19T13:13:09.930348+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "25f33a1b3e8b28377414ec4642b4a49b9f5921d123ad40f7cf64265cbb53945e",
+      "hash": "555ebd6a6f094b9671b98221daf291cd92a1a2ad057fe36db95bbce53beb4112",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -28,7 +28,7 @@
       "url": "https://www.legislation.gov.uk/ukpga/2002/30/section/50",
       "baseline": "ef95c4094d2f45907a0505d70c2823e116f3fb6162435d80d8f3eae883ec4d6f",
       "hash": "ef95c4094d2f45907a0505d70c2823e116f3fb6162435d80d8f3eae883ec4d6f",
-      "status": "Check failed \u2014 HTTPError; open official source manually"
+      "status": "Page matches baseline \u2014 not proof law is unchanged"
     },
     {
       "name": "Dispersal powers",
@@ -41,7 +41,7 @@
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "6d9b113766db98141670a190b67b6df576888a7ef1fef96f5ecc2fdf963c0273",
+      "hash": "9cee59b94593466a4549a7959429e2f2f92c6e03c71aadbde35952e5ef3aae7d",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -62,7 +62,7 @@
       "name": "IOPC reviews",
       "url": "https://www.policeconduct.gov.uk/complaints/reviews-and-appeals",
       "baseline": "215416cf5f6c3a8ba89776f77bbc683c80b65b4ea432e1a78d88e41592f6a030",
-      "hash": "cb5ecc87d18fb888d6afc6c13d275ce9061b5cc487378ba60b0d636523d11a23",
+      "hash": "29e2d69334d7f1ecb780e3a9192d5c8bc91350109013ff99057d88df9ac9115b",
       "status": "Page differs from baseline \u2014 human review needed"
     }
   ]
