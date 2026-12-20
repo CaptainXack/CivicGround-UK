@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T13:13:09.930348+00:00",
+  "generated": "2026-12-20T13:16:40.261078+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
@@ -28,7 +28,7 @@
       "url": "https://www.legislation.gov.uk/ukpga/2002/30/section/50",
       "baseline": "ef95c4094d2f45907a0505d70c2823e116f3fb6162435d80d8f3eae883ec4d6f",
       "hash": "ef95c4094d2f45907a0505d70c2823e116f3fb6162435d80d8f3eae883ec4d6f",
-      "status": "Page matches baseline \u2014 not proof law is unchanged"
+      "status": "Check failed \u2014 TimeoutError; open official source manually"
     },
     {
       "name": "Dispersal powers",
@@ -41,14 +41,14 @@
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "9cee59b94593466a4549a7959429e2f2f92c6e03c71aadbde35952e5ef3aae7d",
+      "hash": "ebd1a573a30cc42043b2a3324bd52a295a9f3f13b1b7b466d94de2a1741ca319",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
       "name": "Crime and Policing Act 2026",
       "url": "https://www.legislation.gov.uk/ukpga/2026/20/contents",
       "baseline": "0926c9a261fcfbab3692e2dd303f31c716e27bba92a5957aabd28533629c7457",
-      "hash": "b976db18af207367d8510b5100b6a9359d4abcc86ace03068bb387cac6f8526f",
+      "hash": "cbf2240d063a2d49cfc293eab5630ec3672ce44840a32bf7136ff0633914b28d",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
