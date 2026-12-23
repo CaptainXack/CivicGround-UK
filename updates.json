@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T14:58:13.571895+00:00",
+  "generated": "2026-12-23T14:51:56.158153+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "555ebd6a6f094b9671b98221daf291cd92a1a2ad057fe36db95bbce53beb4112",
+      "hash": "01b9a1d9cba37ec5e5f52551e335ea19570845164e376e970197263bf3e4b0ab",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -41,7 +41,7 @@
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "9cee59b94593466a4549a7959429e2f2f92c6e03c71aadbde35952e5ef3aae7d",
+      "hash": "ebd1a573a30cc42043b2a3324bd52a295a9f3f13b1b7b466d94de2a1741ca319",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -62,7 +62,7 @@
       "name": "IOPC reviews",
       "url": "https://www.policeconduct.gov.uk/complaints/reviews-and-appeals",
       "baseline": "215416cf5f6c3a8ba89776f77bbc683c80b65b4ea432e1a78d88e41592f6a030",
-      "hash": "ef04421591fb0164d29cc1972b52aa33e447ae5e395caf77cfb8f39df161adcf",
+      "hash": "3eec51e00d8b7974235160bdbcf7faddf9c25c0971ded8cb0f3757aa5529bb09",
       "status": "Page differs from baseline \u2014 human review needed"
     }
   ]
