@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T14:08:36.957836+00:00",
+  "generated": "2026-12-27T14:29:58.736778+00:00",
   "note": "Page-text comparison only; amendments, commencement, judicial developments and false positives require human review.",
   "sources": [
     {
       "name": "PACE",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/contents",
       "baseline": "6beb03e9d9f9d8830076002614155759593e4656907b438f767007091e534c5d",
-      "hash": "555ebd6a6f094b9671b98221daf291cd92a1a2ad057fe36db95bbce53beb4112",
+      "hash": "e62a07b55fe8ebaa99940e441cbc382368296df38bb3e261dc699e964ef6eddd",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
@@ -34,14 +34,14 @@
       "name": "Dispersal powers",
       "url": "https://www.legislation.gov.uk/ukpga/2014/12/section/35",
       "baseline": "8f1c73addf68571bbd1cb77b49119d9d308d96bcac5dcf1e133c96b78a06bb64",
-      "hash": "d57ce143cd39deca3adf69ff49cac5f41a936739c4c5b4dbd5f16b1439b7ba07",
+      "hash": "88c43fcc659c81aa6ee0b2f2ea2253a7356865d35928b7abfb9c1ad0e66d3f69",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
       "name": "Terrorism Act s.43",
       "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/43",
       "baseline": "a7425cbae585fe3102b0d2c538991bf9ba76ffa9bca86b967a6a406696b21d0f",
-      "hash": "9cee59b94593466a4549a7959429e2f2f92c6e03c71aadbde35952e5ef3aae7d",
+      "hash": "dcb83c9bfc0219fb20dfe4a7ed6cce02efe47c35f341d76f1eeacfd234a0d743",
       "status": "Page differs from baseline \u2014 human review needed"
     },
     {
